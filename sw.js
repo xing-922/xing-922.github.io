@@ -1,13 +1,15 @@
-const CACHE='personal-page-v2';
+const CACHE='personal-page-v3';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
   const keys=await caches.keys();
-  await Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)));
+  await Promise.all(keys.filter(k=>k.startsWith('personal-page-')&&k!==CACHE).map(k=>caches.delete(k)));
   await clients.claim();
 })()));
 self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET')return;
   const url=new URL(e.request.url);
+  // 根目錄 SW 範圍涵蓋全站，只處理個人頁面本身，子站（星期五／貓戰／杖劍）不攔截
+  if(url.pathname!=='/'&&url.pathname!=='/index.html')return;
   const sameOrigin=url.origin===self.location.origin;
   // 網路優先：同源請求繞過 HTTP 快取向伺服器確認，
   // 失敗（離線）才用快取，確保改版後重開就看到新版。
