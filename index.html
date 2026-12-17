@@ -21,6 +21,8 @@ footer{color:#6b7885;font-size:12px;margin-top:28px}
 a{-webkit-tap-highlight-color:transparent}
 .card:active,.card:focus{border-color:#2a3340;outline:none}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d1117">
 </head>
 <body>
 <div class="wrap">
@@ -47,5 +49,6 @@ a{-webkit-tap-highlight-color:transparent}
 
 <footer>GitHub：<a href="https://github.com/xing-922" style="color:#4a9eff;text-decoration:none">github.com/xing-922</a></footer>
 </div>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
 </body>
 </html>
