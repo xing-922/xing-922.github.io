@@ -4,7 +4,7 @@
 
 三張卡片連結到我做的網站：
 
-- **星期五 Discord 機器人**：管理面板、log（含語音進出）、訊息/語音等級、精選牆、表情/貼圖統計、訊息/語音排行、客服單、追蹤等功能
+- **星期五 Discord 機器人**：管理面板、log（含語音進出）、訊息/語音等級、精選牆、表情/貼圖統計、訊息/語音排行（可選單頻道）、客服單、追蹤等功能
   - 網站：https://xing-922.github.io/friday-bot/
   - 倉庫：https://github.com/xing-922/friday-bot
   - 支援伺服器：https://discord.gg/C2GWaxe9Wg
