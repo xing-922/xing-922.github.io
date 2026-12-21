@@ -9,8 +9,8 @@
   - 倉庫：https://github.com/xing-922/friday-bot
   - 支援伺服器：https://discord.gg/C2GWaxe9Wg
 - **貓咪大戰爭活動追蹤**：台版／日版官方新關卡、新敵人、新能力、禮包圖
-  - 網站：https://xing-922.github.io/battlecats-tracker/
-  - 倉庫：https://github.com/xing-922/battlecats-tracker
+  - 網站：https://xing-922.github.io/battlecats-update/
+  - 倉庫：https://github.com/xing-922/battlecats-update
 - **杖劍傳說工具**：賽季時間線、養成計算、技能與夥伴資料、國度地圖
   - 網站：https://xing-922.github.io/swordxstaff-tool/
   - 倉庫：https://github.com/xing-922/swordxstaff-tool
