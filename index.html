@@ -24,7 +24,9 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .card:active,.card:focus{border-color:#2a3340;outline:none}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0d1117">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="https://avatars.githubusercontent.com/u/368566983?s=512&amp;v=4">
+<link rel="apple-touch-icon" href="https://avatars.githubusercontent.com/u/368566983?s=512&amp;v=4">
 <style id="xinghe-unified">
 /* 星河四站統一設計（2026-12-17）：同一套變數與元件外觀 */
 :root{color-scheme:dark;--xh-bg:#0d1117;--xh-card:#161b22;--xh-border:#2a3340;--xh-text:#e6edf3;--xh-muted:#9aa7b4;--xh-accent:#4a9eff;
@@ -51,6 +53,13 @@ input,select,textarea{background:var(--xh-card)!important;color:var(--xh-text)!i
 h1{font-size:24px}.card{padding:16px 18px;margin-bottom:12px;width:100%;box-sizing:border-box}
 .card h2{font-size:17px}.links a{color:var(--xh-accent)}
 footer{color:var(--xh-muted)}
+/* 卡片整列可點（標題連結撐滿整卡）＋連結觸控高度至少 44px */
+.card{position:relative;cursor:pointer}
+.card h2 a{color:inherit;text-decoration:none}
+.card h2 a::after{content:"";position:absolute;inset:0;border-radius:12px}
+.links{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:4px 8px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;margin-right:0}
+footer a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
@@ -60,27 +69,27 @@ footer{color:var(--xh-muted)}
 <div class="sub">xing-922 ・ Discord 機器人與遊戲工具</div>
 
 <div class="card">
-<h2>星期五 Discord 機器人</h2>
+<h2><a href="https://xing-922.github.io/friday-bot/">星期五 Discord 機器人</a></h2>
 <p>管理面板、log、等級、精選牆、統計排行、客服單、追蹤與抽獎。</p>
-<div class="links"><a href="https://xing-922.github.io/friday-bot/" target="_blank" rel="noopener">網站</a><a href="https://github.com/xing-922/friday-bot" target="_blank" rel="noopener">GitHub 倉庫</a><a href="https://discord.gg/C2GWaxe9Wg" target="_blank" rel="noopener">支援伺服器</a></div>
+<div class="links"><a href="https://xing-922.github.io/friday-bot/">網站</a><a href="https://github.com/xing-922/friday-bot" target="_blank" rel="noopener">GitHub 倉庫</a><a href="https://discord.gg/C2GWaxe9Wg" target="_blank" rel="noopener">支援伺服器</a></div>
 </div>
 
 <div class="card">
-<h2>貓咪大戰爭更新統整</h2>
+<h2><a href="https://xing-922.github.io/battlecats-update/">貓咪大戰爭更新統整</a></h2>
 <p>日版／台版更新統整：新貓、聯組、敵人、轉蛋與關卡。</p>
-<div class="links"><a href="https://xing-922.github.io/battlecats-update/" target="_blank" rel="noopener">網站</a><a href="https://github.com/xing-922/battlecats-update" target="_blank" rel="noopener">GitHub 倉庫</a></div>
+<div class="links"><a href="https://xing-922.github.io/battlecats-update/">網站</a><a href="https://github.com/xing-922/battlecats-update" target="_blank" rel="noopener">GitHub 倉庫</a></div>
 </div>
 
 <div class="card">
-<h2>杖劍傳說工具</h2>
+<h2><a href="https://xing-922.github.io/swordxstaff-tool/">杖劍傳說工具</a></h2>
 <p>賽季時間線、養成計算、技能、夥伴與幻獸資料。</p>
-<div class="links"><a href="https://xing-922.github.io/swordxstaff-tool/" target="_blank" rel="noopener">網站</a><a href="https://github.com/xing-922/swordxstaff-tool" target="_blank" rel="noopener">GitHub 倉庫</a></div>
+<div class="links"><a href="https://xing-922.github.io/swordxstaff-tool/">網站</a><a href="https://github.com/xing-922/swordxstaff-tool" target="_blank" rel="noopener">GitHub 倉庫</a></div>
 </div>
 
 <div class="card">
-<h2>杖劍傳說活動</h2>
+<h2><a href="https://xing-922.github.io/swordxstaff-event/">杖劍傳說活動</a></h2>
 <p>聯動、時裝與家具活動整理。</p>
-<div class="links"><a href="https://xing-922.github.io/swordxstaff-event/" target="_blank" rel="noopener">網站</a><a href="https://github.com/xing-922/swordxstaff-event" target="_blank" rel="noopener">GitHub 倉庫</a></div>
+<div class="links"><a href="https://xing-922.github.io/swordxstaff-event/">網站</a><a href="https://github.com/xing-922/swordxstaff-event" target="_blank" rel="noopener">GitHub 倉庫</a></div>
 </div>
 
 <footer>GitHub：<a href="https://github.com/xing-922" target="_blank" rel="noopener" style="color:#4a9eff;text-decoration:none">github.com/xing-922</a></footer>
