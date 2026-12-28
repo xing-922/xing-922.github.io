@@ -1,0 +1,10 @@
+{
+  "version": "0.1.5",
+  "files": {
+    "index.html": "bdbe422cc7eb75d2772196abd21549a19183e6ae936485650dd2628f7042feae",
+    "app.js": "3bd54a9893a3ff1aee604e44b5546c93c53c14d7e6504613ee1fefdfa4edfbaa",
+    "app.css": "313a132a97fdb1b79b5e543374c89ecbd39a31101d5d526fc45eaa9e094482ee",
+    "master-ui/base.css": "0f96266258781a45be10890b89aedaae84c649e1678bd6943eb1b3636b3f1327",
+    "master-ui/standalone.css": "41ec6b824fa8ba44a24a8ef3dea51a52c899d610b35fcc4d3396a2decc4a8dac"
+  }
+}
