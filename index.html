@@ -26,7 +26,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .card:active,.card:focus{border-color:#2a3340;outline:none}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#11151c">
 <style id="xinghe-unified">
 /* 星河四站統一設計（2026-12-17）：同一套變數與元件外觀 */
 :root{color-scheme:dark;--xh-bg:#0d1117;--xh-card:#161b22;--xh-border:#2a3340;--xh-text:#e6edf3;--xh-muted:#9aa7b4;--xh-accent:#4a9eff;
@@ -447,5 +447,16 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 
 })();
 </script>
+<style id="dark-layering">
+/* 深色分層：底 #11151c → 卡片 #1a2029 → 彈窗/浮起 #232b36，陰影可見 */
+:root{--xh-bg:#11151c;--xh-card:#1a2029;--xh-border:#2e3947;
+--bg:#11151c;--surface:#1a2029;--surface2:#232b36;--border:#2e3947;
+--color-surface:#1a2029;--color-surface-raised:#232b36;--color-surface-raised-low:#1a2029;
+--color-surface-inset:#141922;--surface-color:#1a2029}
+.card,.tlcard{box-shadow:0 2px 10px rgba(0,0,0,.45)!important}
+.sheet,.mapsheet{background:#232b36!important;box-shadow:0 16px 44px rgba(0,0,0,.6)!important}
+.drawer{background:var(--surface)!important;box-shadow:2px 0 18px rgba(0,0,0,.5)!important}
+
+</style>
 </body>
 </html>
